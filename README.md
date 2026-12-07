@@ -6,7 +6,7 @@ Quick facts about me:
 
 - FromSoftware games enthusiast – the only thing that piss me off more than programming is Dark Souls Series (try not to agree),
 
-- bouldering buddy – you’ll probably find me pulling off moves like this at the climbing gym 🐒
+- bouldering buddy – you’ll probably find me pulling off moves like this at a climbing gym 🐒
 
 <div>
     <img width="100px"src="https://github.com/ogioldat/ogioldat/blob/main/monkey.gif" alt="Image description">
